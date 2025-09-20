@@ -17,4 +17,4 @@ A simple interactive counter built with HTML, CSS, and JavaScript. Practice for 
 - Using JavaScript variables to track state.
 
 ## Live Demo
-🔗 [View the live project on GitHub Pages](https://your-username.github.io/simple-counter-app/)
+🔗 
